@@ -9,7 +9,7 @@ Create Snippet
     METHOD : POST
     SAMPLE CURL REQUEST : curl -v http://localhost:3000/snippets -X POST -H "Accept: application/json" -H "Content-Type: application/json" -d '{"snippet": {"snippet_text": "sample snippets text" ,"private": true}}'
 
-creating new sub admin
+List recent snippets
 
     API NAME : List recent n snippets 
     INPUT : count
